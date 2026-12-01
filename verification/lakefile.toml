@@ -1,0 +1,5 @@
+name = "Uint256Verification"
+defaultTargets = ["Uint256Verification"]
+
+[[lean_lib]]
+name = "Uint256Verification"

@@ -1,5 +1,11 @@
 # Fixed size 256-bit math library
 
+This is a fork of Holiman’s `uint256` Go library with independent Lean 4
+verification work. The first proof establishes that a model of `AddOverflow`
+returns the correct wrapped sum and overflow flag for every pair of 256-bit
+inputs. [Upstream library](https://github.com/holiman/uint256) ·
+[Proof and build instructions](verification/README.md)
+
 This is a library specialized at replacing the big.Int library for math based on 256-bit types, used by both 
 [go-ethereum](https://github.com/ethereum/go-ethereum) and [erigon](https://github.com/ledgerwatch/erigon).
 
